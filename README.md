@@ -1,5 +1,9 @@
 # 简刻 · JianKe
 
+**[↓ 下载简刻 1.5.0（DMG）](https://github.com/huwenchao1991/JianKe/releases/download/v1.5.0/JianKe-1.5.0-arm64.dmg)**　·　[版本说明与文件校验](https://github.com/huwenchao1991/JianKe/releases/tag/v1.5.0)　·　[全部版本](https://github.com/huwenchao1991/JianKe/releases)
+
+适用于 Apple 芯片的 Mac，需 macOS 14 或更高版本。打开 DMG，将“简刻”拖入“应用程序”文件夹。此版本使用本机临时签名，未经 Apple 公证。
+
 简刻是一款原生 macOS 菜单栏应用，把待办、专注计时和用时统计放在一起。所有记录保存在本机，无需账号，应用运行时无需联网。
 
 <p>
