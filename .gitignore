@@ -1,0 +1,29 @@
+# Local builds, test fixtures, reports, and caches
+/ai_analyze/output/
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.app/
+*.dSYM/
+*.dmg
+*.pkg
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.log
+
+# Personal data, credentials, signing material
+*.sqlite*
+*.db
+*.db-*
+*.storedata*
+*.key
+*.pem
+*.p12
+*.mobileprovision
+.env
+.env.*
